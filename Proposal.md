@@ -60,4 +60,25 @@
     - Rinse and repeat until certain time has elapsed or until accurate / effective
     - Front-end stuff such as video upload and analysis
 ### Timeline 
-TBD
+
+
+#### Constructing the Neural Network 
+
++ Technologies
+    + There are many resources for developing a deep learning neural network of which we will be using Keras and TensorFlow.js
+    + Keras will be used to build and test the model as it has many libraries/resources available to it.
+        + Our model will implement a 16 layer neural network (VGG16) 
+    + TensorFlow.js will be used to actually house the model for user testing/submission
+
+    + #### Why Both?
+        + Keras has a richer selection of resources but cannot be pushed to the frontend; we would need to house all user submissions.
+        + TensorFlow.js combines nicely with Keras and will let us offload much of the model processing onto the client by running the model on the frontend.
+
++ Model Development 
+    + We will be conducting various experiments at the onset of our project to establish the weight of certain factors on the model
+        + Image distortion
+        + Training Data Configuration Configuarations
++ Model Fitness
+    + Once we know our ideal configuration, we will use binary_crossentropy and categorical_crossentropy to adjust model fitness. We believe that binary_crossentropy will be the most applicable, but will test categorical for thoroughness.
++ Model Training/Validation
+    + The model will be validated on an 80 / 20 scale; 80% of our data to used for training, 20% for validation
